@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# GNU Radio Companion
+.grc_gnuradio/
+*.grc.bak
+
+# IQ recordings and decoder outputs (large, regenerate them)
+*.dat
+*.cf32
+*.cfile
+*.iq
+*.raw
+*.wav
+*.s
+*.cadu
+*.cbor
+
+# Files written by the receivers when the flowgraphs run
+**/flowgraphs/image*.s
+**/flowgraphs/Image*.png
